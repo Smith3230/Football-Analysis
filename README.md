@@ -1,5 +1,5 @@
 # Football Video Intelligence Pipeline: Tracking, Team Assignment, and Motion Analytics
-
+##
 ## 1. Overview
 This project is a computer-vision pipeline for football match analysis that transforms raw broadcast video into structured, frame-level analytics. It detects players, referees, and the ball; tracks entities across frames; compensates for camera motion; maps motion to a field-relative coordinate system; estimates player speed and distance; assigns teams by jersey color clustering; and estimates ball possession over time.
 
@@ -62,20 +62,20 @@ football_analysis_yolo/
 +-- yolo_inference.py                       # Standalone YOLO inference test script
 +-- image.png                               # Sample output snapshot
 +-- trackers/
-¦   +-- tracker.py                          # Detection, ByteTrack tracking, annotations
+ï¿½   +-- tracker.py                          # Detection, ByteTrack tracking, annotations
 +-- camera_movement_estimator/
-¦   +-- camera_movement_estimator.py        # Optical-flow camera motion estimation
+ï¿½   +-- camera_movement_estimator.py        # Optical-flow camera motion estimation
 +-- view_transformer/
-¦   +-- view_transformer.py                 # Perspective mapping to field coordinates
+ï¿½   +-- view_transformer.py                 # Perspective mapping to field coordinates
 +-- speed_and_distance_estimator/
-¦   +-- speed_and_distance_estimator.py     # Speed/distance computation and overlays
+ï¿½   +-- speed_and_distance_estimator.py     # Speed/distance computation and overlays
 +-- team_assigner/
-¦   +-- team_assigner.py                    # Team clustering from jersey color features
+ï¿½   +-- team_assigner.py                    # Team clustering from jersey color features
 +-- player_ball_assigner/
-¦   +-- player_ball_assigner.py             # Ball possession assignment heuristic
+ï¿½   +-- player_ball_assigner.py             # Ball possession assignment heuristic
 +-- utils/
-¦   +-- video_utils.py                      # Video read/write helpers
-¦   +-- bbox_utils.py                       # Geometric and distance helper functions
+ï¿½   +-- video_utils.py                      # Video read/write helpers
+ï¿½   +-- bbox_utils.py                       # Geometric and distance helper functions
 +-- stubs/
     +-- track_stubs.pkl                     # Cached object tracks
     +-- camera_movement_stub.pkl            # Cached camera motion values
